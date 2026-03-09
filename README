@@ -1,0 +1,193 @@
+# Credit Card Fraud Detection using Machine Learning
+
+## Project Overview
+
+Credit card fraud has become one of the major issues in financial transactions. Fraudulent activities can lead to huge financial losses for banks and customers. Detecting fraudulent transactions accurately is essential to ensure secure online payments.
+
+This project focuses on building a **machine learning model to detect fraudulent credit card transactions**. The model analyzes transaction patterns and predicts whether a transaction is **Normal** or **Fraudulent**.
+
+A **Streamlit web application** is also developed to provide a simple interface where users can enter transaction details and instantly check whether the transaction is fraud or normal.
+
+---
+
+## Dataset
+
+The dataset used in this project is the **Credit Card Fraud Detection Dataset**.
+
+It contains transactions made by European cardholders in September 2013. The dataset is highly unbalanced because the number of fraudulent transactions is very small compared to normal transactions.
+
+Due to the large size of the dataset, it is not included in this repository.
+
+Dataset Link:
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
+Dataset Information:
+
+* Total Transactions: 284,807
+* Fraudulent Transactions: 492
+* Features: 30
+* Highly imbalanced dataset
+
+Features include:
+
+* V1 to V28 (PCA transformed features)
+* Time
+* Amount
+* Class (0 = Normal Transaction, 1 = Fraud Transaction)
+
+---
+
+## Project Objectives
+
+* Detect fraudulent credit card transactions using machine learning.
+* Build a predictive model using historical transaction data.
+* Develop an interactive web interface for fraud prediction.
+* Provide a simple and easy-to-use fraud detection system.
+
+---
+
+## Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Streamlit
+* Jupyter Notebook
+* Git & GitHub
+
+---
+
+## Machine Learning Algorithm
+
+The model used in this project is:
+
+**Logistic Regression**
+
+Logistic Regression is used because:
+
+* It works well for binary classification problems.
+* It is simple and efficient.
+* It provides good performance for fraud detection tasks.
+
+---
+
+## Project Structure
+
+Credit-Card-Fraud
+│
+├── app.py
+├── fraud_detection.ipynb
+├── fraud_detection_model.pkl
+├── .gitignore
+└── README.md
+
+Description:
+
+app.py
+Streamlit web application used to predict fraud transactions.
+
+fraud_detection.ipynb
+Jupyter Notebook used for data preprocessing, model training, and evaluation.
+
+fraud_detection_model.pkl
+Saved trained machine learning model.
+
+.gitignore
+Used to ignore large files like datasets.
+
+README.md
+Project documentation.
+
+---
+
+## Installation
+
+Step 1: Clone the repository
+
+git clone https://github.com/Hamsa2003/Credit-Card-Fraud.git
+
+Step 2: Navigate to project folder
+
+cd Credit-Card-Fraud
+
+Step 3: Install required libraries
+
+pip install pandas numpy scikit-learn streamlit
+
+---
+
+## Running the Application
+
+Run the Streamlit application using the following command:
+
+streamlit run app.py
+
+After running the command, the application will open in your browser.
+
+Default address:
+
+http://localhost:8501
+
+---
+
+## Application Workflow
+
+1. User enters transaction details (Amount).
+2. The system processes the input data.
+3. The trained machine learning model predicts the result.
+4. The application displays:
+
+Normal Transaction
+or
+Fraud Transaction
+
+---
+
+## Output
+
+The system classifies transactions into two categories:
+
+Normal Transaction
+Fraud Transaction
+
+---
+
+## Advantages
+
+* Fast fraud detection
+* Simple user interface
+* Machine learning based prediction
+* Helps reduce financial fraud risks
+
+---
+
+## Limitations
+
+* Dataset is highly imbalanced
+* Model accuracy can be improved with advanced algorithms
+* Only limited input features are used in the web application
+
+---
+
+## Future Enhancements
+
+* Use advanced models like Random Forest or XGBoost
+* Improve accuracy using feature engineering
+* Deploy the application on cloud platforms
+* Add visualization dashboards for fraud analysis
+
+---
+
+## Author
+
+Hamsaveni P
+Computer Science Student
+
+---
+
+## Project Repository
+
+GitHub Repository:
+https://github.com/Hamsa2003/Credit-Card-Fraud.git
+
